@@ -1,0 +1,6 @@
+{
+  "name": "Keuangan Sekolah",
+  "description": "Aplikasi keuangan Tata Usaha (TU) untuk mengelola kas sekolah, pembayaran SPP, laporan pengeluaran rutin, notifikasi tagihan WhatsApp, dan dashboard analisis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
